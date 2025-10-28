@@ -1,0 +1,23 @@
+:root {
+  --bg-color: #0a0a0a;
+  --text-color: #ededed;
+  --grid-line: rgba(255, 255, 255, 0.05);
+}
+
+/* yellow theme overrides */
+.theme-yellow {
+  --bg-color: #FFD94D;
+  --text-color: #000;
+  --grid-line: rgba(0, 0, 0, 0.3);   /* darker so it’s visible on bright yellow */
+}
+
+/* the class that actually draws the grid */
+.bg-grid {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 50px 50px;
+  transition: background-color 0.3s, color 0.3s, background-image 0.3s;
+}
